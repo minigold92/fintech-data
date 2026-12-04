@@ -1,7 +1,7 @@
 {
-  "asOfDate": "2026-12-03",
+  "asOfDate": "2026-12-04",
   "source": "Yahoo Finance",
-  "updatedAt": "2026-12-03T21:20:54.362890+00:00",
+  "updatedAt": "2026-12-04T10:56:16.128330+00:00",
   "prices": {
     "VOO": {
       "price": 679.48,
@@ -24,9 +24,9 @@
       "changePercent": 0.1
     },
     "SPY": {
-      "price": 739.27,
-      "change": 0.41,
-      "changePercent": 0.06
+      "price": 739.18,
+      "change": 0.32,
+      "changePercent": 0.04
     },
     "AAPL": {
       "price": 346.85,

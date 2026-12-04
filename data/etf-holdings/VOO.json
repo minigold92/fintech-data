@@ -1,9 +1,9 @@
 {
   "symbol": "VOO",
   "name": "Vanguard S&P 500 ETF",
-  "asOfDate": "2026-12-03",
+  "asOfDate": "2026-12-04",
   "source": "Yahoo Finance",
-  "updatedAt": "2026-12-03T21:20:56.478492+00:00",
+  "updatedAt": "2026-12-04T10:56:18.170850+00:00",
   "holdingsCount": 10,
   "holdings": [
     {

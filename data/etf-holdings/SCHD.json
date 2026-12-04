@@ -1,70 +1,70 @@
 {
   "symbol": "SCHD",
   "name": "Schwab U.S. Dividend Equity ETF",
-  "asOfDate": "2026-12-03",
+  "asOfDate": "2026-12-04",
   "source": "Yahoo Finance",
-  "updatedAt": "2026-12-03T21:20:59.099325+00:00",
+  "updatedAt": "2026-12-04T10:56:21.009241+00:00",
   "holdingsCount": 10,
   "holdings": [
     {
-      "symbol": "TXN",
-      "name": "Texas Instruments Inc",
-      "weight": 4.58,
-      "sector": "Technology"
-    },
-    {
-      "symbol": "COP",
-      "name": "ConocoPhillips",
-      "weight": 4.35,
-      "sector": "Energy"
-    },
-    {
-      "symbol": "CVX",
-      "name": "Chevron Corp",
-      "weight": 4.31,
-      "sector": "Energy"
-    },
-    {
       "symbol": "PG",
       "name": "Procter & Gamble Co",
-      "weight": 4.24,
+      "weight": 4.57,
       "sector": "Consumer Defensive"
+    },
+    {
+      "symbol": "HD",
+      "name": "The Home Depot Inc",
+      "weight": 4.44,
+      "sector": "Consumer Cyclical"
+    },
+    {
+      "symbol": "TXN",
+      "name": "Texas Instruments Inc",
+      "weight": 4.31,
+      "sector": "Technology"
     },
     {
       "symbol": "KO",
       "name": "Coca-Cola Co",
-      "weight": 4.13,
+      "weight": 4.31,
       "sector": "Consumer Defensive"
     },
     {
       "symbol": "AMGN",
       "name": "Amgen Inc",
-      "weight": 4.08,
+      "weight": 4.18,
       "sector": "Healthcare"
     },
     {
-      "symbol": "HD",
-      "name": "The Home Depot Inc",
-      "weight": 4.01,
-      "sector": "Consumer Cyclical"
-    },
-    {
-      "symbol": "UNH",
-      "name": "UnitedHealth Group Inc",
-      "weight": 3.95,
-      "sector": "Healthcare"
-    },
-    {
-      "symbol": "MRK",
-      "name": "Merck & Co Inc",
-      "weight": 3.82,
-      "sector": "Healthcare"
+      "symbol": "QCOM",
+      "name": "Qualcomm Inc",
+      "weight": 4.11,
+      "sector": "Technology"
     },
     {
       "symbol": "PEP",
       "name": "PepsiCo Inc",
-      "weight": 3.79,
+      "weight": 4.01,
       "sector": "Consumer Defensive"
+    },
+    {
+      "symbol": "CVX",
+      "name": "Chevron Corp",
+      "weight": 3.91,
+      "sector": "Energy"
+    },
+    {
+      "symbol": "COP",
+      "name": "ConocoPhillips",
+      "weight": 3.88,
+      "sector": "Energy"
+    },
+    {
+      "symbol": "ABT",
+      "name": "Abbott Laboratories",
+      "weight": 3.82,
+      "sector": "Healthcare"
     }
   ]
 }
