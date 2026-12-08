@@ -1,62 +1,62 @@
 {
-  "asOfDate": "2026-12-05",
+  "asOfDate": "2026-12-08",
   "source": "Yahoo Finance",
-  "updatedAt": "2026-12-05T03:21:22.608363+00:00",
+  "updatedAt": "2026-12-08T07:25:32.117371+00:00",
   "prices": {
     "VOO": {
-      "price": 669.37,
-      "change": -10.11,
-      "changePercent": -1.49
+      "price": 662.89,
+      "change": -6.48,
+      "changePercent": -0.97
     },
     "QQQ": {
-      "price": 654.41,
-      "change": -17.75,
-      "changePercent": -2.64
+      "price": 644.16,
+      "change": -10.25,
+      "changePercent": -1.57
     },
     "SCHD": {
-      "price": 35.71,
-      "change": 0.12,
-      "changePercent": 0.34
+      "price": 35.47,
+      "change": -0.24,
+      "changePercent": -0.67
     },
     "VTI": {
-      "price": 359.9,
-      "change": -4.97,
-      "changePercent": -1.36
+      "price": 356.1,
+      "change": -3.8,
+      "changePercent": -1.06
     },
     "SPY": {
-      "price": 728.08,
-      "change": -11.1,
-      "changePercent": -1.5
+      "price": 721.14,
+      "change": -6.94,
+      "changePercent": -0.95
     },
     "AAPL": {
-      "price": 345.87,
-      "change": -0.98,
-      "changePercent": -0.28
+      "price": 349.46,
+      "change": 3.59,
+      "changePercent": 1.04
     },
     "MSFT": {
-      "price": 450.0,
-      "change": -17.11,
-      "changePercent": -3.66
+      "price": 458.57,
+      "change": 8.57,
+      "changePercent": 1.9
     },
     "GOOGL": {
-      "price": 285.39,
-      "change": -6.32,
-      "changePercent": -2.17
+      "price": 287.75,
+      "change": 2.58,
+      "changePercent": 0.9
     },
     "AMZN": {
-      "price": 254.52,
-      "change": -4.26,
-      "changePercent": -1.65
+      "price": 255.26,
+      "change": 0.74,
+      "changePercent": 0.29
     },
     "NVDA": {
-      "price": 138.81,
-      "change": -11.76,
-      "changePercent": -7.81
+      "price": 130.87,
+      "change": -7.94,
+      "changePercent": -5.72
     },
     "TSLA": {
-      "price": 410.65,
-      "change": -14.11,
-      "changePercent": -3.32
+      "price": 368.12,
+      "change": -42.53,
+      "changePercent": -10.36
     }
   }
 }
