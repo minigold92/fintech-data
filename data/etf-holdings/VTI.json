@@ -1,9 +1,9 @@
 {
   "symbol": "VTI",
   "name": "Vanguard Morningstar Total Stock Market ETF",
-  "asOfDate": "2026-12-09",
+  "asOfDate": "2026-12-10",
   "source": "Yahoo Finance",
-  "updatedAt": "2026-12-09T06:27:52.298485+00:00",
+  "updatedAt": "2026-12-10T10:10:33.730823+00:00",
   "holdingsCount": 10,
   "holdings": [
     {
