@@ -1,9 +1,9 @@
 {
   "symbol": "SPY",
   "name": "State Street SPDR S&P 500 ETF Trust",
-  "asOfDate": "2026-12-11",
+  "asOfDate": "2026-12-12",
   "source": "SSGA",
-  "updatedAt": "2026-12-11T11:23:52.402747+00:00",
+  "updatedAt": "2026-12-12T11:43:12.921088+00:00",
   "holdingsCount": 504,
   "holdings": [
     {
