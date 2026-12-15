@@ -1,9 +1,9 @@
 {
   "symbol": "SCHD",
   "name": "Schwab U.S. Dividend Equity ETF",
-  "asOfDate": "2026-12-12",
+  "asOfDate": "2026-12-15",
   "source": "Yahoo Finance",
-  "updatedAt": "2026-12-12T11:43:08.243622+00:00",
+  "updatedAt": "2026-12-15T15:55:38.527006+00:00",
   "holdingsCount": 10,
   "holdings": [
     {
