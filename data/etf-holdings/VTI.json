@@ -1,69 +1,69 @@
 {
   "symbol": "VTI",
   "name": "Vanguard Morningstar Total Stock Market ETF",
-  "asOfDate": "2026-12-16",
+  "asOfDate": "2026-12-17",
   "source": "Yahoo Finance",
-  "updatedAt": "2026-12-16T09:42:43.434519+00:00",
+  "updatedAt": "2026-12-17T02:02:59.148410+00:00",
   "holdingsCount": 10,
   "holdings": [
     {
       "symbol": "AAPL",
       "name": "Apple Inc",
-      "weight": 6.91,
-      "sector": "Technology"
-    },
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA Corp",
-      "weight": 6.44,
+      "weight": 7.31,
       "sector": "Technology"
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corp",
-      "weight": 5.33,
+      "weight": 5.12,
+      "sector": "Technology"
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA Corp",
+      "weight": 4.94,
       "sector": "Technology"
     },
     {
       "symbol": "AMZN",
       "name": "Amazon.com Inc",
-      "weight": 3.21,
+      "weight": 3.55,
       "sector": "Consumer Cyclical"
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc Class A",
-      "weight": 2.26,
+      "weight": 2.45,
       "sector": "Communication Services"
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom Inc",
-      "weight": 2.13,
+      "weight": 2.18,
       "sector": "Technology"
     },
     {
       "symbol": "META",
       "name": "Meta Platforms Inc Class A",
-      "weight": 1.86,
+      "weight": 1.98,
       "sector": "Communication Services"
     },
     {
       "symbol": "GOOG",
       "name": "Alphabet Inc Class C",
-      "weight": 1.79,
+      "weight": 1.93,
       "sector": "Communication Services"
     },
     {
       "symbol": "LLY",
       "name": "Eli Lilly and Co",
-      "weight": 1.65,
+      "weight": 1.67,
       "sector": "Healthcare"
     },
     {
       "symbol": "TSLA",
       "name": "Tesla Inc",
-      "weight": 1.55,
+      "weight": 1.65,
       "sector": "Consumer Cyclical"
     }
   ]
