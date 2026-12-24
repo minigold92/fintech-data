@@ -1,105 +1,105 @@
 {
   "symbol": "SPY",
   "name": "State Street SPDR S&P 500 ETF Trust",
-  "asOfDate": "2026-12-23",
+  "asOfDate": "2026-12-24",
   "source": "SSGA",
-  "updatedAt": "2026-12-23T01:57:55.900697+00:00",
+  "updatedAt": "2026-12-24T02:15:47.430252+00:00",
   "holdingsCount": 504,
   "holdings": [
     {
       "symbol": "AAPL",
       "name": "APPLE INC",
-      "weight": 7.85,
-      "sector": "Technology"
-    },
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA CORP",
-      "weight": 5.38,
+      "weight": 7.87,
       "sector": "Technology"
     },
     {
       "symbol": "MSFT",
       "name": "MICROSOFT CORP",
-      "weight": 5.38,
+      "weight": 5.41,
+      "sector": "Technology"
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA CORP",
+      "weight": 5.16,
       "sector": "Technology"
     },
     {
       "symbol": "AMZN",
       "name": "AMAZON.COM INC",
-      "weight": 4.19,
+      "weight": 4.26,
       "sector": "Consumer Cyclical"
     },
     {
       "symbol": "AVGO",
       "name": "BROADCOM INC",
-      "weight": 3.01,
+      "weight": 2.94,
       "sector": "Technology"
     },
     {
       "symbol": "GOOGL",
       "name": "ALPHABET INC CL A",
-      "weight": 2.7,
+      "weight": 2.71,
       "sector": "Communication Services"
     },
     {
       "symbol": "META",
       "name": "META PLATFORMS INC CLASS A",
-      "weight": 2.53,
+      "weight": 2.57,
       "sector": "Communication Services"
     },
     {
       "symbol": "GOOG",
       "name": "ALPHABET INC CL C",
-      "weight": 2.17,
+      "weight": 2.18,
       "sector": "Communication Services"
     },
     {
       "symbol": "TSLA",
       "name": "TESLA INC",
-      "weight": 1.74,
+      "weight": 1.75,
       "sector": "Consumer Cyclical"
     },
     {
       "symbol": "BRK.B",
       "name": "BERKSHIRE HATHAWAY INC CL B",
-      "weight": 1.69,
+      "weight": 1.71,
       "sector": "Unknown"
     },
     {
       "symbol": "LLY",
       "name": "ELI LILLY + CO",
-      "weight": 1.66,
+      "weight": 1.68,
       "sector": "Healthcare"
     },
     {
       "symbol": "MU",
       "name": "MICRON TECHNOLOGY INC",
-      "weight": 1.43,
-      "sector": "Technology"
-    },
-    {
-      "symbol": "AMD",
-      "name": "ADVANCED MICRO DEVICES",
-      "weight": 1.31,
+      "weight": 1.39,
       "sector": "Technology"
     },
     {
       "symbol": "JPM",
       "name": "JPMORGAN CHASE + CO",
-      "weight": 1.28,
+      "weight": 1.3,
       "sector": "Financial Services"
+    },
+    {
+      "symbol": "AMD",
+      "name": "ADVANCED MICRO DEVICES",
+      "weight": 1.24,
+      "sector": "Technology"
     },
     {
       "symbol": "V",
       "name": "VISA INC CLASS A SHARES",
-      "weight": 1.18,
+      "weight": 1.2,
       "sector": "Financial Services"
     },
     {
       "symbol": "XOM",
       "name": "EXXONMOBIL HOLDINGS CORP",
-      "weight": 1.0,
+      "weight": 1.03,
       "sector": "Energy"
     },
     {
@@ -111,13 +111,13 @@
     {
       "symbol": "WMT",
       "name": "WALMART INC",
-      "weight": 0.85,
+      "weight": 0.87,
       "sector": "Consumer Defensive"
     },
     {
       "symbol": "MA",
       "name": "MASTERCARD INC   A",
-      "weight": 0.84,
+      "weight": 0.85,
       "sector": "Financial Services"
     },
     {
@@ -129,7 +129,7 @@
     {
       "symbol": "ABBV",
       "name": "ABBVIE INC",
-      "weight": 0.8,
+      "weight": 0.81,
       "sector": "Healthcare"
     },
     {
@@ -141,8 +141,14 @@
     {
       "symbol": "COST",
       "name": "COSTCO WHOLESALE CORP",
-      "weight": 0.72,
+      "weight": 0.74,
       "sector": "Consumer Defensive"
+    },
+    {
+      "symbol": "CVX",
+      "name": "CHEVRON CORP",
+      "weight": 0.65,
+      "sector": "Energy"
     },
     {
       "symbol": "PANW",
@@ -151,15 +157,15 @@
       "sector": "Technology"
     },
     {
-      "symbol": "CVX",
-      "name": "CHEVRON CORP",
-      "weight": 0.63,
-      "sector": "Energy"
-    },
-    {
       "symbol": "PG",
       "name": "PROCTER + GAMBLE CO/THE",
-      "weight": 0.63,
+      "weight": 0.64,
+      "sector": "Consumer Defensive"
+    },
+    {
+      "symbol": "KO",
+      "name": "COCA COLA CO/THE",
+      "weight": 0.57,
       "sector": "Consumer Defensive"
     },
     {
@@ -167,12 +173,6 @@
       "name": "GENERAL ELECTRIC",
       "weight": 0.57,
       "sector": "Industrials"
-    },
-    {
-      "symbol": "KO",
-      "name": "COCA COLA CO/THE",
-      "weight": 0.57,
-      "sector": "Consumer Defensive"
     },
     {
       "symbol": "MRK",
@@ -195,20 +195,20 @@
     {
       "symbol": "BAC",
       "name": "BANK OF AMERICA CORP",
-      "weight": 0.48,
-      "sector": "Financial Services"
-    },
-    {
-      "symbol": "INTC",
-      "name": "INTEL CORP",
       "weight": 0.47,
-      "sector": "Technology"
+      "sector": "Financial Services"
     },
     {
       "symbol": "PM",
       "name": "PHILIP MORRIS INTERNATIONAL",
-      "weight": 0.44,
+      "weight": 0.45,
       "sector": "Consumer Defensive"
+    },
+    {
+      "symbol": "INTC",
+      "name": "INTEL CORP",
+      "weight": 0.45,
+      "sector": "Technology"
     },
     {
       "symbol": "RTX",
@@ -219,7 +219,7 @@
     {
       "symbol": "TXN",
       "name": "TEXAS INSTRUMENTS INC",
-      "weight": 0.43,
+      "weight": 0.42,
       "sector": "Technology"
     },
     {
@@ -229,21 +229,21 @@
       "sector": "Healthcare"
     },
     {
-      "symbol": "CAT",
-      "name": "CATERPILLAR INC",
-      "weight": 0.42,
-      "sector": "Industrials"
-    },
-    {
       "symbol": "IBM",
       "name": "INTL BUSINESS MACHINES CORP",
       "weight": 0.42,
       "sector": "Technology"
     },
     {
+      "symbol": "CAT",
+      "name": "CATERPILLAR INC",
+      "weight": 0.42,
+      "sector": "Industrials"
+    },
+    {
       "symbol": "CRWD",
       "name": "CROWDSTRIKE HOLDINGS INC   A",
-      "weight": 0.42,
+      "weight": 0.41,
       "sector": "Technology"
     },
     {
@@ -261,7 +261,7 @@
     {
       "symbol": "AMAT",
       "name": "APPLIED MATERIALS INC",
-      "weight": 0.4,
+      "weight": 0.38,
       "sector": "Technology"
     },
     {
@@ -271,16 +271,10 @@
       "sector": "Technology"
     },
     {
-      "symbol": "LRCX",
-      "name": "LAM RESEARCH CORP",
-      "weight": 0.38,
-      "sector": "Technology"
-    },
-    {
-      "symbol": "ORCL",
-      "name": "ORACLE CORP",
-      "weight": 0.38,
-      "sector": "Technology"
+      "symbol": "WFC",
+      "name": "WELLS FARGO + CO",
+      "weight": 0.37,
+      "sector": "Financial Services"
     },
     {
       "symbol": "GS",
@@ -289,15 +283,15 @@
       "sector": "Financial Services"
     },
     {
-      "symbol": "WFC",
-      "name": "WELLS FARGO + CO",
+      "symbol": "ORCL",
+      "name": "ORACLE CORP",
       "weight": 0.37,
-      "sector": "Financial Services"
+      "sector": "Technology"
     },
     {
       "symbol": "LIN",
       "name": "LINDE PLC",
-      "weight": 0.36,
+      "weight": 0.37,
       "sector": "Basic Materials"
     },
     {
@@ -305,6 +299,12 @@
       "name": "WALT DISNEY CO/THE",
       "weight": 0.36,
       "sector": "Communication Services"
+    },
+    {
+      "symbol": "LRCX",
+      "name": "LAM RESEARCH CORP",
+      "weight": 0.36,
+      "sector": "Technology"
     }
   ],
   "totalHoldings": 504
