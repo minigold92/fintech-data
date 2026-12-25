@@ -1,57 +1,57 @@
 {
   "symbol": "SPY",
   "name": "State Street SPDR S&P 500 ETF Trust",
-  "asOfDate": "2026-12-24",
+  "asOfDate": "2026-12-25",
   "source": "SSGA",
-  "updatedAt": "2026-12-24T02:15:47.430252+00:00",
+  "updatedAt": "2026-12-25T02:11:07.112850+00:00",
   "holdingsCount": 504,
   "holdings": [
     {
       "symbol": "AAPL",
       "name": "APPLE INC",
-      "weight": 7.87,
+      "weight": 7.83,
       "sector": "Technology"
     },
     {
       "symbol": "MSFT",
       "name": "MICROSOFT CORP",
-      "weight": 5.41,
+      "weight": 5.38,
       "sector": "Technology"
     },
     {
       "symbol": "NVDA",
       "name": "NVIDIA CORP",
-      "weight": 5.16,
+      "weight": 5.34,
       "sector": "Technology"
     },
     {
       "symbol": "AMZN",
       "name": "AMAZON.COM INC",
-      "weight": 4.26,
+      "weight": 4.23,
       "sector": "Consumer Cyclical"
     },
     {
       "symbol": "AVGO",
       "name": "BROADCOM INC",
-      "weight": 2.94,
+      "weight": 3.0,
       "sector": "Technology"
     },
     {
       "symbol": "GOOGL",
       "name": "ALPHABET INC CL A",
-      "weight": 2.71,
+      "weight": 2.68,
       "sector": "Communication Services"
     },
     {
       "symbol": "META",
       "name": "META PLATFORMS INC CLASS A",
-      "weight": 2.57,
+      "weight": 2.54,
       "sector": "Communication Services"
     },
     {
       "symbol": "GOOG",
       "name": "ALPHABET INC CL C",
-      "weight": 2.18,
+      "weight": 2.15,
       "sector": "Communication Services"
     },
     {
@@ -63,31 +63,31 @@
     {
       "symbol": "BRK.B",
       "name": "BERKSHIRE HATHAWAY INC CL B",
-      "weight": 1.71,
+      "weight": 1.7,
       "sector": "Unknown"
     },
     {
       "symbol": "LLY",
       "name": "ELI LILLY + CO",
-      "weight": 1.68,
+      "weight": 1.67,
       "sector": "Healthcare"
     },
     {
       "symbol": "MU",
       "name": "MICRON TECHNOLOGY INC",
-      "weight": 1.39,
+      "weight": 1.37,
       "sector": "Technology"
     },
     {
       "symbol": "JPM",
       "name": "JPMORGAN CHASE + CO",
-      "weight": 1.3,
+      "weight": 1.29,
       "sector": "Financial Services"
     },
     {
       "symbol": "AMD",
       "name": "ADVANCED MICRO DEVICES",
-      "weight": 1.24,
+      "weight": 1.26,
       "sector": "Technology"
     },
     {
@@ -99,7 +99,7 @@
     {
       "symbol": "XOM",
       "name": "EXXONMOBIL HOLDINGS CORP",
-      "weight": 1.03,
+      "weight": 1.02,
       "sector": "Energy"
     },
     {
@@ -111,7 +111,7 @@
     {
       "symbol": "WMT",
       "name": "WALMART INC",
-      "weight": 0.87,
+      "weight": 0.86,
       "sector": "Consumer Defensive"
     },
     {
@@ -123,7 +123,7 @@
     {
       "symbol": "CSCO",
       "name": "CISCO SYSTEMS INC",
-      "weight": 0.82,
+      "weight": 0.81,
       "sector": "Technology"
     },
     {
@@ -141,13 +141,13 @@
     {
       "symbol": "COST",
       "name": "COSTCO WHOLESALE CORP",
-      "weight": 0.74,
+      "weight": 0.73,
       "sector": "Consumer Defensive"
     },
     {
       "symbol": "CVX",
       "name": "CHEVRON CORP",
-      "weight": 0.65,
+      "weight": 0.64,
       "sector": "Energy"
     },
     {
@@ -163,16 +163,16 @@
       "sector": "Consumer Defensive"
     },
     {
+      "symbol": "GE",
+      "name": "GENERAL ELECTRIC",
+      "weight": 0.58,
+      "sector": "Industrials"
+    },
+    {
       "symbol": "KO",
       "name": "COCA COLA CO/THE",
       "weight": 0.57,
       "sector": "Consumer Defensive"
-    },
-    {
-      "symbol": "GE",
-      "name": "GENERAL ELECTRIC",
-      "weight": 0.57,
-      "sector": "Industrials"
     },
     {
       "symbol": "MRK",
@@ -199,21 +199,27 @@
       "sector": "Financial Services"
     },
     {
+      "symbol": "INTC",
+      "name": "INTEL CORP",
+      "weight": 0.46,
+      "sector": "Technology"
+    },
+    {
       "symbol": "PM",
       "name": "PHILIP MORRIS INTERNATIONAL",
       "weight": 0.45,
       "sector": "Consumer Defensive"
     },
     {
-      "symbol": "INTC",
-      "name": "INTEL CORP",
-      "weight": 0.45,
-      "sector": "Technology"
-    },
-    {
       "symbol": "RTX",
       "name": "RTX CORP",
       "weight": 0.44,
+      "sector": "Industrials"
+    },
+    {
+      "symbol": "CAT",
+      "name": "CATERPILLAR INC",
+      "weight": 0.42,
       "sector": "Industrials"
     },
     {
@@ -229,16 +235,16 @@
       "sector": "Healthcare"
     },
     {
+      "symbol": "NFLX",
+      "name": "NETFLIX INC",
+      "weight": 0.42,
+      "sector": "Communication Services"
+    },
+    {
       "symbol": "IBM",
       "name": "INTL BUSINESS MACHINES CORP",
       "weight": 0.42,
       "sector": "Technology"
-    },
-    {
-      "symbol": "CAT",
-      "name": "CATERPILLAR INC",
-      "weight": 0.42,
-      "sector": "Industrials"
     },
     {
       "symbol": "CRWD",
@@ -247,22 +253,10 @@
       "sector": "Technology"
     },
     {
-      "symbol": "NFLX",
-      "name": "NETFLIX INC",
-      "weight": 0.41,
-      "sector": "Communication Services"
-    },
-    {
       "symbol": "AMGN",
       "name": "AMGEN INC",
       "weight": 0.4,
       "sector": "Healthcare"
-    },
-    {
-      "symbol": "AMAT",
-      "name": "APPLIED MATERIALS INC",
-      "weight": 0.38,
-      "sector": "Technology"
     },
     {
       "symbol": "ANET",
@@ -271,9 +265,15 @@
       "sector": "Technology"
     },
     {
+      "symbol": "AMAT",
+      "name": "APPLIED MATERIALS INC",
+      "weight": 0.38,
+      "sector": "Technology"
+    },
+    {
       "symbol": "WFC",
       "name": "WELLS FARGO + CO",
-      "weight": 0.37,
+      "weight": 0.38,
       "sector": "Financial Services"
     },
     {
@@ -283,22 +283,22 @@
       "sector": "Financial Services"
     },
     {
-      "symbol": "ORCL",
-      "name": "ORACLE CORP",
+      "symbol": "DIS",
+      "name": "WALT DISNEY CO/THE",
       "weight": 0.37,
-      "sector": "Technology"
+      "sector": "Communication Services"
     },
     {
       "symbol": "LIN",
       "name": "LINDE PLC",
-      "weight": 0.37,
+      "weight": 0.36,
       "sector": "Basic Materials"
     },
     {
-      "symbol": "DIS",
-      "name": "WALT DISNEY CO/THE",
+      "symbol": "ORCL",
+      "name": "ORACLE CORP",
       "weight": 0.36,
-      "sector": "Communication Services"
+      "sector": "Technology"
     },
     {
       "symbol": "LRCX",
