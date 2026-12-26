@@ -1,9 +1,9 @@
 {
   "symbol": "QQQ",
   "name": "Invesco QQQ Trust",
-  "asOfDate": "2026-12-25",
+  "asOfDate": "2026-12-26",
   "source": "Yahoo Finance",
-  "updatedAt": "2026-12-25T02:11:01.570804+00:00",
+  "updatedAt": "2026-12-26T02:02:36.550858+00:00",
   "holdingsCount": 10,
   "holdings": [
     {
